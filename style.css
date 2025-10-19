@@ -1,0 +1,263 @@
+.navbar{
+    background-color: aliceblue;
+    color: rgb(4, 4, 128);
+    display: flex;
+    justify-content: space-around;
+}
+.nav-content{
+    color: rgb(4, 4, 128);
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.nav-content img{
+    width: 35%;
+}
+.nav-content h2{
+    align-items: center;
+    font-weight: bold;
+}
+.links{
+   list-style: none;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 30px;
+   align-items: center; 
+}
+a{
+    color: rgb(4, 4, 128);
+}
+.nav-links{
+    color: rgb(4, 4, 128);
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+/* From Uiverse.io by mrhyddenn */ 
+.shadow__btn {
+  padding: 10px 20px;
+  border: none;
+  font-size: 17px;
+  color: #fff;
+  border-radius: 7px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: 0.5s;
+  transition-property: box-shadow;
+}
+
+.shadow__btn {
+  background: rgb(0,140,255);
+  box-shadow: 0 0 25px rgb(0,140,255);
+}
+
+.shadow__btn:hover {
+  box-shadow: 0 0 5px rgb(0,140,255),
+              0 0 25px rgb(0,140,255),
+              0 0 50px rgb(0,140,255),
+              0 0 100px rgb(0,140,255);
+}
+.carousel-caption{
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.carousel-caption h2{
+    font-weight: bolder;
+}
+.section2{
+    padding: 3%;
+    background-color: aliceblue;   
+}   
+.section2-content{
+    padding: 2%;
+    color: rgb(4, 4, 128);
+    text-align: center; 
+}
+.section2-content h1{
+    font-weight: bold;
+}
+.section2-content p{
+    color: rgb(167, 166, 166);
+}
+.section2-cards{
+    padding: 1%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    text-align: center;
+}
+.card{
+    align-items: center;
+}
+.card img{
+    width: 30%;
+}
+.section3{
+    padding: 2%;
+    background-color: aliceblue;
+}
+.section3-content{
+    color: rgb(4, 4, 128);
+    text-align: center;
+}
+.section3-content h1{
+    font-weight: bold;
+}
+.section3-content p{
+    color: rgb(167, 166, 166);
+}
+.section3-img{
+    padding: 2%;
+    justify-items: center;
+    align-items: center;
+}
+.img1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 2%;
+}
+.img2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.section4{
+    padding: 2%;
+    background-color: aliceblue;
+}
+.section4-content{
+    padding: 2%;
+    text-align: center;
+}
+.section4-content h1{
+    color: rgb(4, 4, 128);
+    font-weight: bold;
+}
+.section4-content p{
+     color: rgb(167, 166, 166);
+}
+.section4-card{
+    padding: 2%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.Card-body{
+    text-align: center;
+    color: rgb(4, 4, 128);
+}
+.Card-body h5{
+    color: rgb(167, 166, 166);
+}
+.section5{
+    padding: 3%;
+    background-color: aliceblue;
+}
+.section5-content{
+    text-align: center;
+}
+.section5-content h1{
+    color: rgb(4, 4, 128);
+    font-weight: bold;
+}
+.section5-content p{
+    color: rgb(167, 166, 166);
+}
+.section5-images{
+    padding: 2%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.section6-content{
+    padding: 2%;
+    background-image: url(https://blog.milesbrand.com/hubfs/LuxuryRealEstateBranding.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 90vh;
+    justify-items: center;
+    justify-content: center;
+}
+.section6-content h1{
+      color: rgb(4, 4, 128);
+      font-weight: bold;
+}
+.section6-form{
+    color: rgb(4, 4, 128);
+   background-color: rgba(231, 227, 227, 0.9);
+}
+/* From Uiverse.io by gharsh11032000 */ 
+.button {
+  cursor: pointer;
+  position: relative;
+  padding: 10px 24px;
+  font-size: 18px;
+  color: rgb(4, 4, 128);
+  border: 2px solid rgb(4, 4, 128);
+  border-radius: 34px;
+  background-color: transparent;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.320, 1);
+  overflow: hidden;
+}
+
+.button::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 50px;
+  height: 50px;
+  border-radius: inherit;
+  scale: 0;
+  z-index: -1;
+  background-color:  rgb(4, 4, 128);;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+.button:hover::before {
+  scale: 3;
+}
+
+.button:hover {
+  color: #212121;
+  scale: 1.1;
+  box-shadow: 0 0px 20px rgb(4, 4, 128);
+}
+
+.button:active {
+  scale: 1;
+}
+.section7-content{
+    padding: 2%;
+    background-image: url(https://cdn-ilecheh.nitrocdn.com/ssaGPyLlMGGcwXJbhJjqUoXxCsOrhOQj/assets/images/optimized/rev-997e43e/www.clvgroup.com/wp-content/uploads/1734370114508_CLV_Group__Real_estate_investing_-scaled.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 90vh;
+}
+.content{
+    color:rgb(4, 4, 128);
+    background-color: rgba(231, 227, 227, 0.9);
+}
+.content h1{
+    font-weight: bold;
+    text-align: center;
+}
+.content p{
+    text-align: center;
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    color:rgb(4, 4, 128) ;
+}
+.footer{
+    padding: 4%;
+    background-color:rgb(4, 4, 128);
+    color: aliceblue;
+    text-align: center;
+}
